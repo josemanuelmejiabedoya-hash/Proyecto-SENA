@@ -1,5 +1,5 @@
 <h1 align="center">Hola soy Jose Manuel Mejia Bedoya</h1>
-<h3 align="center">Estudainte de desarrollo de software</h3>
+<h3 align="center">Estudiante de desarrollo de software</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Bienvenido+a+mi+GitHub;Ingeniero+de+Software;Apasionado+por+la+tecnología+y+la+innovación" alt="Typing SVG" />
